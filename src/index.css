@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Motiva Sans", sans-serif;
+  background-color: #171d25;
+  color: white;
+}
+
+.login-form {
+  background-image: url("/src/assets/bg-loginform.jpg");
+}
+
+.login-button {
+  background: linear-gradient(90deg, #06bfff 0%, #2d73ff 100%);
+  border-radius: 2px;
+  cursor: pointer;
+}
